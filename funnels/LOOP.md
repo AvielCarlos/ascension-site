@@ -249,3 +249,27 @@ Rules:
 - Funnel: 9 chats -> 3 gave details (Jessica, Lexi, Teresa partial) -> 2 previews/songs shared -> 0 paid.
 - Instagram identity: dropdown still only experienceaventi; unchanged.
 - Budget step-up: not due today (no FIRST SALE, before 28 Nov); due next run.
+
+## 28 Nov 2026 ~9:30 am PT ~ Round 1 judged, Round 2 started
+- BUDGET RAISED TO 15/day: CA$140 -> CA$208 (28 Nov). Spent to date CA$57.93 + CA$15 x 10 days (28 Nov-7 Dec). "1 campaign was published".
+- Round 1 ready (every ad over CA$5). Lifetime per ad (23-28 Nov): spend / impressions / link clicks / Messenger chats / cost per chat
+  - V2 story angle: CA$15.48 / ~263 / 13 / 6 / CA$2.58  (1st, parent)
+  - Reel A "Xmas preview Reel · Messenger": CA$16.28 / ~187 / 11 / 4 / CA$4.07  (2nd, parent)
+  - Reel B Mom ballad: CA$6.56 / ~96 / 4 / 1 / CA$6.56  (off)
+  - V3 deadline angle: CA$14.09 / ~268 / 7 / 2 / CA$7.05  (off)
+  - Reel C Dad country: CA$5.52 / ~89 / 2 / 0 / ~  (off)
+  - Total CA$57.93, 13 chats, CA$4.46 per chat.
+- Inbox (13 ad chats = Ads Manager). New since 27 Nov: Pattie R. Hester (Reel A; country, Alan Jackson feel; preview + CA$49 Square link sent; she said she could not hear it / did not like it; Aviel offered another way to send), Wanda Rowe Garrett (V2; asked price; offered preview, no details), Donelle Kilgore (V2; asked price + styles, "whatever is your preference", no details), Colette Charette (V2, today 10:07; tapped free preview, no details yet). No change: Lexi (agreed, payment not confirmed), Jessica, Teresa, Bobbie, Amanda, Ken, Marvin, Patricia, Susan.
+- Funnel: 13 chats -> 4 gave details (Jessica, Lexi, Teresa partial, Pattie) -> 3 previews (Jessica, Lexi, Pattie) -> 0 paid.
+- Turned off (toggle only): V3 deadline angle, Reel B Mom ballad, Reel C Dad country.
+- Instagram identity: dropdown still only experienceaventi; unchanged.
+
+## Round 2 ~ started 28 Nov 2026 ~9:30 am PT (6 ads)
+- Parents: "Xmas Messenger · V2 story angle", "Xmas preview Reel · Messenger" (Reel A).
+- Children (all Send message CTA, Ascension Technologies page, experienceaventi IG, no Meta AI images, enhancements off):
+  - "Xmas Messenger · R2-V2-a long-distance" ~ video xmas-preview-ad-v2 (Reel A), headline "Turn your memory into a song", text: "Far from family this Christmas? 🎶 Tell me who it's for and one moment you share ~ I'll turn it into a free 30-second Christmas preview, sent right here in Messenger within 2 days. Love it? The full song is from US$19 🎄"
+  - "Xmas Messenger · R2-V2-b Reel B Mom" ~ video xmas-reel-B-song-mom, V2 text and headline unchanged ("What's one memory you'd love to hear in a song? 🎶 Tell me who it's for and one moment you share ~ ..."). Meta auto-added Reel C as related media; removed. AI-media box re-ticked.
+  - "Xmas Messenger · R2-A-a grandparents" ~ Reel A video, original headline, text: "Give Grandma and Grandpa a song about them this Christmas 🎄💗 Message me who it's for and I'll write you a free 30-second preview ~ sent right here in Messenger within 2 days. Love it? The full song is from US$19. No card needed to hear it first."
+  - "Xmas Messenger · R2-A-b first Christmas" ~ Reel A video, original headline, text: "Your first Christmas together? Give them a song about the two of you 🎄💗 Message me who it's for and I'll write you a free 30-second preview ~ sent right here in Messenger within 2 days. Love it? The full song is from US$19. No card needed to hear it first."
+  - Note: Reel A's child b would have been original copy + Reel B video, which is exactly the Round 1 "Reel B Mom ballad" ad (and Reel C likewise), so it got a second copy angle instead.
+- Judge Round 2 when every active ad has CA$5+ or on 1 Dec ~9:30 am PT.
