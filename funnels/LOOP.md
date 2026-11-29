@@ -279,3 +279,15 @@ Rules:
 - Final (23-29 Nov, Ads Manager): CA$77.78 spent of CA$208 lifetime, 1,139 impressions, 46 link clicks, 16 Messenger chats, CA$4.86 per chat, 0 confirmed orders (no FIRST SALE line).
 - Per ad (spend / link clicks / chats / cost per chat): V2 story angle CA$17.29 / 14 / 6 / CA$2.88 (winner); R2-V2-b Reel B Mom CA$8.79 / 3 / 3 / CA$2.93; Reel A "Xmas preview Reel · Messenger" CA$17.25 / 12 / 4 / CA$4.31; R2-V2-a long-distance CA$4.98 / 0 / 0; R2-A-a grandparents CA$1.17 / 2 / 0; R2-A-b first Christmas CA$2.04 / 2 / 0; Round 1 ads off since 28 Nov.
 - Takeaway: V2 story copy ("What's one memory you'd love to hear in a song?") wins on both videos; the Mom ballad reel matched it in Round 2.
+
+## 29 Nov 2026 (later) ~ Aviel: keep the best two + two close variants; campaign back ON ~ Round 3
+- Aviel asked "keep the best two and create maybe two more that are close to the winning two" and picked "Turn on + evolve". Campaign 52669360360313 switched back ON (Active). The loop continues to 7 Dec (ignore the "loop finished" block above).
+- Kept (parents): "Xmas Messenger · V2 story angle" (6 chats, CA$2.88/chat) and "Xmas Messenger · R2-V2-b Reel B Mom" (3 chats, CA$2.93/chat). Both use the V2 story text.
+- Turned off (toggle only): "Xmas preview Reel · Messenger" (Reel A, CA$4.31/chat), R2-V2-a long-distance, R2-A-a grandparents, R2-A-b first Christmas (0 chats each).
+- New (one close child per winner; same video, one copy change; Send message CTA; experienceaventi IG, avielandromeda still not available):
+  - "Xmas Messenger · R3-V2-a hear before you pay" ~ Reel A video (xmas-preview-ad-v2), headline unchanged, text: "What's one memory you'd love to hear in a song? 🎶 Tell me who it's for and one moment you share ~ I'll turn it into a free 30-second Christmas preview, sent right here in Messenger within 2 days. Hear it before you pay ~ the full song is from US$19 🎄"
+  - "Xmas Messenger · R3-MomB-a memory with Mom" ~ Reel B video (xmas-reel-B-song-mom), headline unchanged, text: "What's one memory with Mom you'd love to hear in a song? 🎶 Tell me one moment you share ~ I'll turn it into a free 30-second Christmas preview, sent right here in Messenger within 2 days. Love it? The full song is from US$19 🎄"
+
+## Round 3 ~ started 29 Nov 2026 ~11 am PT (4 ads, Aviel's 2+2 format)
+- Ads: V2 story angle, R2-V2-b Reel B Mom, R3-V2-a hear before you pay, R3-MomB-a memory with Mom.
+- Judge when every active ad has CA$5+ or on 2 Dec ~11 am PT. Next rounds follow Aviel's 2+2: keep the top 2, add 1 close child of each (4 ads).
