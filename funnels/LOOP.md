@@ -273,3 +273,9 @@ Rules:
   - "Xmas Messenger · R2-A-b first Christmas" ~ Reel A video, original headline, text: "Your first Christmas together? Give them a song about the two of you 🎄💗 Message me who it's for and I'll write you a free 30-second preview ~ sent right here in Messenger within 2 days. Love it? The full song is from US$19. No card needed to hear it first."
   - Note: Reel A's child b would have been original copy + Reel B video, which is exactly the Round 1 "Reel B Mom ballad" ad (and Reel C likewise), so it got a second copy angle instead.
 - Judge Round 2 when every active ad has CA$5+ or on 1 Dec ~9:30 am PT.
+
+## 29 Nov 2026 ~ campaign found OFF, loop finished
+- Campaign "Christmas songs · free preview · Messenger (B)" (52669360360313) shows Off in Ads Manager (switched off outside the loop; all ads "Campaign off"). Stop rule applied: loop ended, daily task disabled.
+- Final (23-29 Nov, Ads Manager): CA$77.78 spent of CA$208 lifetime, 1,139 impressions, 46 link clicks, 16 Messenger chats, CA$4.86 per chat, 0 confirmed orders (no FIRST SALE line).
+- Per ad (spend / link clicks / chats / cost per chat): V2 story angle CA$17.29 / 14 / 6 / CA$2.88 (winner); R2-V2-b Reel B Mom CA$8.79 / 3 / 3 / CA$2.93; Reel A "Xmas preview Reel · Messenger" CA$17.25 / 12 / 4 / CA$4.31; R2-V2-a long-distance CA$4.98 / 0 / 0; R2-A-a grandparents CA$1.17 / 2 / 0; R2-A-b first Christmas CA$2.04 / 2 / 0; Round 1 ads off since 28 Nov.
+- Takeaway: V2 story copy ("What's one memory you'd love to hear in a song?") wins on both videos; the Mom ballad reel matched it in Round 2.
