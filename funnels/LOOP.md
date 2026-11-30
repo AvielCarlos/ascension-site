@@ -291,3 +291,14 @@ Rules:
 ## Round 3 ~ started 29 Nov 2026 ~11 am PT (4 ads, Aviel's 2+2 format)
 - Ads: V2 story angle, R2-V2-b Reel B Mom, R3-V2-a hear before you pay, R3-MomB-a memory with Mom.
 - Judge when every active ad has CA$5+ or on 2 Dec ~11 am PT. Next rounds follow Aviel's 2+2: keep the top 2, add 1 close child of each (4 ads).
+
+## 29–30 Nov 2026 · OFFER SWITCHED: free preview -> $5 preview credited toward the song
+Aviel: "Maybe it should say $5 preview not free" -> chose option 2 (switch everything).
+- Videos: xmas-reel-A-5dollar.mp4 (15.5 s) and xmas-reel-B-mom-5dollar.mp4 (13.5 s). New pills "$5 song preview / Goes toward your song", end card "Hear it first. $5 song preview." Old videos end on a "free" card: retired.
+- All 4 Round 3 ads: new video, $5 primary text, chat template switched to the $5 version. On R3-MomB-a, old "related media" (free video) was removed.
+  Copy model: "...a 30-second Christmas preview for just $5, sent right here in Messenger within 2 days. Love it? Your $5 goes toward the full song, from US$19 🎄"
+- Shared chat template: Q1 "I want my $5 preview 🎁" -> "Yay! 🎶 Tell me 3 things: 1) who it's for + their name, 2) a favourite memory or two from this year, 3) the vibe (...). I'll send a $5 link, then your 30-sec preview here within 2 days. Your $5 goes toward the full song 💗" (300-char limit). Q2 price answer mentions $5 credited.
+- Business Suite automations (auto-reply, Song price, Song timing, Who sings/AI, Order/pay, Song styles): all switched to $5 wording. FAQ automation is off (untouched).
+- Site: songs/christmas page buttons, price line, sticky bar, og:description, FAQ -> $5 (commit 4daaeba).
+- Loop task prompt updated: $5 copy rules, only $5 videos, judge Round 3 on data from 30 Nov.
+- Aviel needs a $5 Square payment link to send in Messenger when someone gives details.
