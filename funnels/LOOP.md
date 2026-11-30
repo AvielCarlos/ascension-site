@@ -302,3 +302,16 @@ Aviel: "Maybe it should say $5 preview not free" -> chose option 2 (switch every
 - Site: songs/christmas page buttons, price line, sticky bar, og:description, FAQ -> $5 (commit 4daaeba).
 - Loop task prompt updated: $5 copy rules, only $5 videos, judge Round 3 on data from 30 Nov.
 - Aviel needs a $5 Square payment link to send in Messenger when someone gives details.
+
+## 30 Nov 2026 ~10 am PT ~ Round 3 measured (not ready to judge)
+- Campaign 52669360360313 Active. Spent CA$96.59 of CA$208 lifetime (23-30 Nov), 1,467 impressions. Today (30 Nov) so far CA$3.42, 1 chat.
+- Round 3 lifetime per ad (spend / impressions / link clicks / Messenger chats / cost per chat):
+  - R2-V2-b Reel B Mom: CA$15.99 / 244 / 7 / 8 / CA$2.00 (today CA$1.98, 1 chat)
+  - R3-MomB-a memory with Mom: CA$7.38 / 119 / 7 / 4 / CA$1.85 (today CA$1.09, 0)
+  - V2 story angle: CA$19.07 / 307 / 16 / 7 / CA$2.72 (today CA$0.15, 0)
+  - R3-V2-a hear before you pay: CA$2.45 / 42 / 1 / 1 / CA$2.45 (today CA$0.20, 0)
+- Since the 29 Nov morning snapshot: +CA$18.81 and +11 chats (~CA$1.71 per chat), mostly 29 Nov. Total ad chats 27.
+- $5 vs free: NOT measurable yet. The editor shows the $5 text, video and $5 chat template on Reel B Mom, but the inbox shows people still getting the FREE version: Marge Haupt-Kremer (today 08:15, ad 52670362625313) saw "free 30-second preview" ad text and the "I want my free preview" template; Marilou Stillwell (29 Nov 17:42) and Cathy Nash ("I want my free preview") too. Likely the old version kept delivering while the 29 Nov edits were in review. Recheck next run; judge the $5 offer only on chats that show the $5 template.
+- Inbox: Aviel is answering ad chats himself (offering full songs at CA$25 / CA$49, sending previews). New since 29 Nov: Marge Haupt-Kremer (song for her late mom, loved Elvis; details given), Marilou Stillwell, Joseph Evans, Shelly Sharpe, Gary Simpson, Christina Apodaca, Cathy Nash, Claire Choquette, Sharon Ballinger, Arlene Rost. No payment confirmation seen.
+- Instagram identity: dropdown still only experienceaventi; unchanged.
+- Round 3 not ready (offer changed; judge on 2 Dec ~11 am PT or when each ad has CA$5 on the $5 version). No ads changed today.
