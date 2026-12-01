@@ -315,3 +315,18 @@ Aviel: "Maybe it should say $5 preview not free" -> chose option 2 (switch every
 - Inbox: Aviel is answering ad chats himself (offering full songs at CA$25 / CA$49, sending previews). New since 29 Nov: Marge Haupt-Kremer (song for her late mom, loved Elvis; details given), Marilou Stillwell, Joseph Evans, Shelly Sharpe, Gary Simpson, Christina Apodaca, Cathy Nash, Claire Choquette, Sharon Ballinger, Arlene Rost. No payment confirmation seen.
 - Instagram identity: dropdown still only experienceaventi; unchanged.
 - Round 3 not ready (offer changed; judge on 2 Dec ~11 am PT or when each ad has CA$5 on the $5 version). No ads changed today.
+
+## 1 Dec 2026 ~9:30 am PT ~ Round 3 measured (not ready to judge)
+- Campaign 52669360360313 Active. Lifetime (23 Nov-1 Dec): CA$120.98 of CA$208, 1,828 impressions, 84 link clicks, 31 Messenger chats, CA$3.90 per chat.
+- Round 3 on the $5 offer (30 Nov-1 Dec): spend / impressions / link clicks / chats / cost per chat
+  - R2-V2-b Reel B Mom: CA$13.21 / 208 / 12 / 5 / CA$2.64 (leader)
+  - R3-MomB-a memory with Mom: CA$12.63 / 171 / 10 / 0 / ~
+  - V2 story angle: CA$1.23 / 31 / 1 / 0 / ~
+  - R3-V2-a hear before you pay: CA$0.74 / 15 / 1 / 0 / ~
+  - Total CA$27.81, 5 chats, CA$5.56 per chat. Today (1 Dec, partial): ~CA$4.60, 0 chats yet.
+- $5 vs free: free offer (23-29 Nov) CA$93.17 / 26 chats = CA$3.58 per chat, ~5 of 26 gave details (~19%). $5 offer so far CA$5.56 per chat; 3 of 5 engaged with the $5 step (2 tapped "I want my $5 preview", 1 asked how to pay), 1 partial details, 0 paid. Small sample. The $5 ad text and template are now delivering (confirmed in Jody, Nora, Charlotte threads).
+- Inbox ($5-era ad chats, all from Reel B Mom 52670362625313): Jody Engen-Solberg (price + styles, no details), Nora Horne (tapped $5 preview, got 3-questions reply, no details yet), Rhonda Kay Romans (asked how to pay; Aviel sent $5 Square link; sent "Rockin' Around the Christmas Tree" reference, genre asked, no who-for yet), Charlotte Snider (tapped $5 preview; $5 Square link sent; no details yet). Marge Haupt-Kremer (free-era chat, song for late mom) wrote today 08:23 "Can you send the free preview now?" ~ unread, needs Aviel.
+- Square: no $5 payments since 29 Nov.
+- Funnel ($5 era): 5 chats -> 1 partial details -> 0 paid -> 0 previews -> 0 full songs.
+- Instagram identity: dropdown still only experienceaventi; unchanged.
+- Round 3 not ready (V2 and R3-V2-a under CA$5 on the $5 offer; 3-day mark 2 Dec). No ads changed.
