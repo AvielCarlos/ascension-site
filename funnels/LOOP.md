@@ -330,3 +330,6 @@ Aviel: "Maybe it should say $5 preview not free" -> chose option 2 (switch every
 - Funnel ($5 era): 5 chats -> 1 partial details -> 0 paid -> 0 previews -> 0 full songs.
 - Instagram identity: dropdown still only experienceaventi; unchanged.
 - Round 3 not ready (V2 and R3-V2-a under CA$5 on the $5 offer; 3-day mark 2 Dec). No ads changed.
+
+## 1 Dec 2026 · ALL ADS STOPPED
+Aviel: "Stop all ads here". Every campaign in act=1098014583061745 turned off (toggle only, nothing deleted): Christmas songs Messenger (B) at CA$113.66 of CA$208 spent, Aventi Promotion, Custom Songs, Songs retargeting (was scheduled). Ads Manager "Active ads" view shows none. Daily loop task paused.
